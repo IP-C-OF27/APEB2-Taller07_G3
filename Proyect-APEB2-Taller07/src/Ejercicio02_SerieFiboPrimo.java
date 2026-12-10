@@ -10,6 +10,8 @@ public class Ejercicio02_SerieFiboPrimo {
         Scanner tcl = new Scanner(System.in);
         int a = 0, b = 1, fib, cantP = 1, sec = 2, lim = 10;
         boolean esPrimo = true;
+        System.out.print("Ingrese el limite: ");
+        lim = tcl.nextInt();
         fib = a + b;
         while (cantP <= lim){
             for (int i = 2; i < sec; i++) {
