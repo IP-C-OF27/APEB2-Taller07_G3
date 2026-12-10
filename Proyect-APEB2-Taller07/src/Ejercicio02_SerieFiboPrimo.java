@@ -8,6 +8,9 @@ import java.util.Scanner;
 public class Ejercicio02_SerieFiboPrimo {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
+        int lim;
+        System.out.print("Ingrese el limite: ");
+        lim = tcl.nextInt();
     }
 }
 /***
