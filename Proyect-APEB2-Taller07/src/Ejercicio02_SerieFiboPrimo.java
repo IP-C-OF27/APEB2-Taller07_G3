@@ -8,8 +8,31 @@ import java.util.Scanner;
 public class Ejercicio02_SerieFiboPrimo {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
+        int a = 0, b = 1, fib, cantP = 1, sec = 2, lim = 10;
+        boolean esPrimo = true;
+        fib = a + b;
+        while (cantP <= lim){
+            for (int i = 2; i < sec; i++) {
+                if (sec % i == 0) {
+                    esPrimo = false;
+                    break;
+                }
+            }
+            if (esPrimo == true){
+                fib = a + b;
+            a = b;
+            b = fib;
+                System.out.print(fib + "/"+ sec + ", ");
+                cantP++;
+            }
+                sec++;
+                esPrimo = true;
+        }
+        System.out.println("");
     }
 }
+
+
 /***
  * EVIDENCIA DEL RUN:
  * Pegue aquí la evidencia de la ejecución del .java
