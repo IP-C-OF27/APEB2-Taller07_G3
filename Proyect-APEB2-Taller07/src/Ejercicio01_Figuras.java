@@ -73,5 +73,33 @@ public class Ejercicio01_Figuras {
 }
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+run:
+Ingrese el limite: 6
+Figura 1:
+*
+**
+***
+****
+*****
+******
+Figura 2:
+     *
+    ***
+   *****
+  *******
+ *********
+***********
+Figura 3:
+     *
+    ***
+   *****
+  *******
+ *********
+***********
+ *********
+  *******
+   *****
+    ***
+     *
+BUILD SUCCESSFUL (total time: 13 seconds)
  */

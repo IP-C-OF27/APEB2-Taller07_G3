@@ -8,34 +8,34 @@ import java.util.Scanner;
 public class Ejercicio02_SerieFiboPrimo {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
-        int a = 0, b = 1, fib, cantP = 1, sec = 2, lim = 10;
-        boolean esPrimo = true;
+        int a = 1, b = 1, aux, cantP = 1, sec = 2, lim;
+        boolean esPrimo;
         System.out.print("Ingrese el limite: ");
         lim = tcl.nextInt();
-        fib = a + b;
-        while (cantP <= lim){
+        while (cantP <= lim) {
+            esPrimo = true;
             for (int i = 2; i < sec; i++) {
                 if (sec % i == 0) {
                     esPrimo = false;
                     break;
                 }
             }
-            if (esPrimo == true){
-                fib = a + b;
-            a = b;
-            b = fib;
-                System.out.print(fib + "/"+ sec + ", ");
+            if (esPrimo) {
+                System.out.print(a + "/" + sec + ", ");
+                aux = a + b;
+                a = b;
+                b = aux;
                 cantP++;
             }
-                sec++;
-                esPrimo = true;
+            sec++;
         }
-        System.out.println("");
+        System.out.println();
     }
 }
-
-
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
- */
+run:
+Ingrese el limite: 8
+1/2, 1/3, 2/5, 3/7, 5/11, 8/13, 13/17, 21/19, 
+BUILD SUCCESSFUL (total time: 1 second)
+*/
