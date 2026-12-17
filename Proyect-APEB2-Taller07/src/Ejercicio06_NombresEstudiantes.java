@@ -18,7 +18,7 @@ Modifique el ciclo repetitivo para que salga del mismo, cuando el usuario
 * iniciales, imagine que estudiantes podría contener millón de nombres, por lo 
 * que fijar iniciales, es ineficiente."
  * @author Joaquin Sanchez, Gabriel Cueva
- * @version 1.0
+ * @version 1.0 
  */
 public class Ejercicio06_NombresEstudiantes {
     public static void main(String[] args) {

@@ -11,7 +11,7 @@ Listado de estudiantes con su nota por debajo del promedio.
 Estudiante con la mejor calificación.
 Estudiante con la calificación mas baja."
  * @author Gabriel Cueva, Joaquin Sanchez
- * @version 1.0
+ * @version 1.0 
  */
 public class Ejercicio07_ParaleloC {
     public static void main(String[] args) {
